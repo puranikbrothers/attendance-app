@@ -1,0 +1,9 @@
+streamlit
+gspread
+google-auth
+google-api-python-client
+pandas
+openpyxl
+pillow
+streamlit-js-eval
+pytz
